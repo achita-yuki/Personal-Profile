@@ -10,13 +10,22 @@ const P = (p, k) => (lang === 'en' && p.en && p.en[k]) || p[k];
 
 /* ===== ข้อมูลผลงาน (แก้ไข/เพิ่มได้ที่นี่) — path ภาพต้องตรงกับโฟลเดอร์ assets ===== */
 const PROJECTS = [
-  { id: 'wms-cold-storage', title: 'WMS Cold Storage', badge: 'ล่าสุด',
+  { id: 'timeline-checker', title: 'Timeline Checker', badge: 'ล่าสุด',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Excel'],
+    summary: 'เว็บติดตามงานแบบไทม์ไลน์ สำหรับดูว่างานไหนกำลังทำ ใกล้กำหนด ล่าช้า หรือเสร็จแล้ว พร้อมแยกตามผู้รับผิดชอบและระดับความสำคัญ',
+    points: ['เพิ่มงานใหม่ หรือนำเข้างานจากไฟล์ Excel / CSV และดาวน์โหลดไฟล์ตัวอย่างได้', 'สรุปสถานะงานเป็นตัวเลข: ทั้งหมด กำลังทำ ใกล้กำหนด ล่าช้า และเสร็จแล้ว พร้อมวงกลมแสดงเปอร์เซ็นต์ที่เสร็จ', 'กรองตามผู้รับผิดชอบและระดับความสำคัญ (สูง / ปกติ / ต่ำ) ค้นหางาน และเรียงตามวันเริ่มต้น', 'ตั้งเกณฑ์แจ้งเตือนงานใกล้กำหนดเป็นจำนวนวัน นับเฉพาะวันทำการ และตั้งวันหยุดได้', 'คัดลอกสรุปงาน ดูภาระงาน สถิติ และประวัติ ส่งออกเป็น Excel / CSV', 'เลือกสีธีมได้ และสลับโหมดอัตโนมัติ / สว่าง / มืด'],
+    images: ['assets/timeline-checker.jpg'],
+    link: { url: 'https://achita-yuki.github.io/Timeline-Checker/', label: 'เปิดใช้งานเว็บ Timeline Checker' },
+    en: { badge: 'Latest', linkLabel: 'Open the Timeline Checker web app',
+      summary: 'A timeline-style task tracker that shows which tasks are in progress, near their deadline, late or done, organised by owner and priority.',
+      points: ['Add new tasks, or import them from Excel / CSV files; a sample file can be downloaded', 'Status summary in numbers: all, in progress, near deadline, late and done, with a ring showing the percentage completed', 'Filter by owner and priority (high / normal / low), search tasks and sort by start date', 'Set the near-deadline alert in days, count working days only, and define holidays', 'Copy a task summary, view workload, statistics and history, and export to Excel / CSV', 'Choose a theme colour and switch between auto / light / dark mode'] } },
+  { id: 'wms-cold-storage', title: 'WMS Cold Storage',
     tags: ['HTML', 'CSS', 'JavaScript', 'SheetJS', 'IndexedDB', 'Excel'],
     summary: 'ระบบจัดการสต็อกคลังสินค้าห้องเย็น สำหรับตัดยอด จัดชุดพาเลทให้พอดี Master Cap และรวมเลท',
     points: ['นำเข้าข้อมูลสต็อกจากไฟล์ Excel / CSV ของระบบ WMS (รองรับข้อมูลหลายหมื่นแถว)', 'ตารางสต็อกรวมยอดตาม LPN พร้อมตัวกรองคลัง Location และประเภท LPN', 'จัดชุดและรวมเลทให้ไม่เกิน Master Cap โดยไม่แยก LPN และไม่รวมข้ามคลัง', 'ตัดยอด บันทึกประวัติ และ Export ผลเป็นไฟล์ Excel', 'โหมดสว่าง/มืด และเก็บข้อมูลในเบราว์เซอร์ด้วย IndexedDB'],
     images: ['assets/wms-cold-storage.jpg'],
     link: { url: 'https://achita-yuki.github.io/wms-app-beta-test/', label: 'เปิดใช้งานเว็บ WMS' },
-    en: { badge: 'Latest', linkLabel: 'Open the WMS web app',
+    en: { linkLabel: 'Open the WMS web app',
       summary: 'Cold-storage warehouse stock management system for stock deduction, arranging pallet sets to fit the Master Cap, and merging pallets.',
       points: ['Import stock data from Excel / CSV files of the WMS system (supports tens of thousands of rows)', 'Stock table totalled by LPN, with filters for warehouse, location and LPN type', 'Arrange and merge pallets without exceeding the Master Cap — never splitting an LPN or merging across warehouses', 'Deduct stock, keep a history, and export the results to an Excel file', 'Light / dark mode, with data stored in the browser using IndexedDB'] } },
   { id: 'catfish-care', title: 'Smart Catfish Care System',
@@ -315,6 +324,7 @@ $('#printBtn').addEventListener('click', () => print());
     add(ac, L('สลับโหมดสว่าง / มืด', 'Toggle light / dark'), 'theme dark light ธีม สว่าง มืด', () => toggleTheme(innerWidth / 2, 0));
     add(ac, L('เปลี่ยนภาษา (English)', 'Switch to Thai (ภาษาไทย)'), 'language english thai ภาษา', () => applyLang(lang === 'en' ? 'th' : 'en'));
     Object.keys(ACCENTS).forEach(k => add(ac, L('เปลี่ยนสีธีม: ', 'Accent colour: ') + L(ACCENTS[k][0], ACCENTS[k][1]), 'accent color colour theme สี ธีม ' + k, () => setAccent(k, true)));
+    add(ac, L('เลือกสีธีมเอง…', 'Pick your own accent colour…'), 'custom color colour picker accent เลือก สี เอง ธีม', () => setTimeout(() => $('#customColor').click(), 30));
     add(ac, L('เปิด/ปิดเอฟเฟกต์', 'Toggle effects'), 'motion animation effects เอฟเฟกต์ แอนิเมชัน', () => setFx(fxOff, true));
     add(ac, L('คัดลอกอีเมล', 'Copy email'), 'email mail copy อีเมล คัดลอก', () => copyText('achitat6@gmail.com'));
     add(ac, L('ดาวน์โหลดเรซูเม่ (PDF)', 'Download resume (PDF)'), 'resume cv pdf download เรซูเม่ ดาวน์โหลด', () => $('#resumeBtn').click());
@@ -558,14 +568,51 @@ if (fine) {
 // สีธีม 4 แบบ (จำค่าไว้)
 const ACCENTS = { mint: ['มิ้นต์', 'Mint'], rose: ['โรส', 'Rose'], amber: ['อำพัน', 'Amber'], blue: ['ฟ้า', 'Blue'] };
 function setAccent(n, save) {
-  if (!ACCENTS[n]) n = 'mint';
+  if (n !== 'custom' && !ACCENTS[n]) n = 'mint';
   if (n === 'mint') root.removeAttribute('data-accent'); else root.dataset.accent = n;
-  $$('.sw').forEach(b => b.setAttribute('aria-pressed', b.dataset.acc === n));
+  $$('.sw[data-acc]').forEach(b => b.setAttribute('aria-pressed', b.dataset.acc === n));
+  $('.sw-custom').classList.toggle('on', n === 'custom');
   if (save) { try { localStorage.setItem('accent', n); } catch (e) {} sparkBurst(innerWidth / 2, 80, 8); }
 }
-$$('.sw').forEach(b => b.addEventListener('click', () => setAccent(b.dataset.acc, true)));
-let savedAcc = 'mint'; try { savedAcc = localStorage.getItem('accent') || 'mint'; } catch (e) {}
-setAccent(savedAcc, false);
+$$('.sw[data-acc]').forEach(b => b.addEventListener('click', () => setAccent(b.dataset.acc, true)));
+
+/* ===== เลือกสีเองได้ทุกสี: ระบบปรับความสว่างให้อ่านชัดอัตโนมัติ (≥ 4.5:1) ทั้งโหมดมืดและสว่าง ===== */
+const hex2rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const relLum = ([r, g, b]) => { const f = v => (v /= 255) <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; return .2126 * f(r) + .7152 * f(g) + .0722 * f(b); };
+const contrast = (a, b) => { const x = relLum(hex2rgb(a)), y = relLum(hex2rgb(b)); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+function rgb2hsl([r, g, b]) {
+  r /= 255; g /= 255; b /= 255; const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn;
+  if (!d) return [0, 0, l * 100];
+  const s = d / (1 - Math.abs(2 * l - 1)); let h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return [(h * 60 + 360) % 360, s * 100, l * 100];
+}
+function hsl2hex(h, s, l) {
+  s /= 100; l /= 100; const k = n => (n + h / 30) % 12, a = s * Math.min(l, 1 - l), f = n => l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1)));
+  return '#' + [f(0), f(8), f(4)].map(v => Math.round(v * 255).toString(16).padStart(2, '0')).join('');
+}
+// ปรับความสว่างจนได้ความต่างสีกับพื้นหลังตามเกณฑ์ (dark: ทำให้สว่างขึ้น, light: ทำให้เข้มขึ้น)
+function readable(h, s, l, bg, lighten) {
+  s = s < 8 ? s : Math.max(s, 45);   // สีเทา/ขาว/ดำ ให้คงเป็นโทนเทา ไม่เติมสี
+  for (let i = 0; i < 80; i++) { const c = hsl2hex(h, s, l); if (contrast(c, bg) >= 4.7) return c; l += lighten ? 1 : -1; if (l > 96 || l < 6) break; }
+  return hsl2hex(h, s, Math.min(96, Math.max(6, l)));
+}
+function applyCustom(hex, save) {
+  if (!/^#[0-9a-f]{6}$/i.test(hex)) return;
+  const [h, s, l] = rgb2hsl(hex2rgb(hex)), h2 = (h + 50) % 360;
+  const dAc = readable(h, s, Math.max(l, 55), '#17223d', true), dAc2 = readable(h2, s, Math.max(l, 55), '#111a30', true);
+  const lAc = readable(h, s, Math.min(l, 45), '#f4f6fc', false), lAc2 = readable(h2, s, Math.min(l, 45), '#ffffff', false);
+  const on = c => contrast('#ffffff', c) >= contrast('#06121f', c) ? '#ffffff' : '#06121f';
+  let st = $('#customAccent'); if (!st) { st = document.createElement('style'); st.id = 'customAccent'; document.head.append(st); }
+  st.textContent = `[data-accent="custom"]{--ac:${dAc};--ac2:${dAc2};--onac:${on(dAc)}}[data-theme="light"][data-accent="custom"]{--ac:${lAc};--ac2:${lAc2};--onac:${on(lAc)}}`;
+  $('#customColor').value = hex.toLowerCase();
+  setAccent('custom', false);
+  if (save) { try { localStorage.setItem('accent', 'custom'); localStorage.setItem('accentHex', hex.toLowerCase()); } catch (e) {} }
+}
+const cc = $('#customColor');
+cc.addEventListener('input', () => applyCustom(cc.value, false));
+cc.addEventListener('change', () => { applyCustom(cc.value, true); sparkBurst(innerWidth / 2, 80, 8); });
+let savedAcc = 'mint', savedHex = ''; try { savedAcc = localStorage.getItem('accent') || 'mint'; savedHex = localStorage.getItem('accentHex') || ''; } catch (e) {}
+if (savedAcc === 'custom' && savedHex) applyCustom(savedHex, false); else setAccent(savedAcc === 'custom' ? 'mint' : savedAcc, false);
 window.ACCENTS = ACCENTS; window.setAccent = setAccent;
 
 // หน้าเปิดเว็บ: แสดงครั้งเดียวต่อการเปิดแท็บ
