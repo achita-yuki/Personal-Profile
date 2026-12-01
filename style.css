@@ -463,3 +463,10 @@ html.nofx .intro{display:none}
 @keyframes fly{40%{transform:translate(8px,-8px) scale(1.2)}to{transform:translate(60px,-60px) scale(.4);opacity:0}}
 html.nofx .intro,html.nofx .bar i::after{display:none}
 @media print{.intro,.swatches,.m-nav{display:none!important}}
+
+/* เลือกสีเอง (color picker) */
+.sw-custom{cursor:pointer}
+.sw-custom::before{background:conic-gradient(#f87171,#fbbf24,#4ade80,#22d3ee,#818cf8,#e879f9,#f87171)}
+.sw-custom.on::before{box-shadow:0 0 0 2px var(--tx)}
+.sw-custom input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;padding:0;border:0}
+.sw-custom:focus-within::before{outline:2px solid var(--ac);outline-offset:3px}
