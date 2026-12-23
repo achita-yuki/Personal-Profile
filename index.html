@@ -1,191 +1,242 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="th" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="app-version" content="5.0">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PMS · Pallet Management System</title>
-<link rel="icon" id="fav" href="Logo%20sungroup.jpg">
-<link rel="apple-touch-icon" href="Logo%20sungroup.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&family=Anuphan:wght@400;500;600;700&family=Niramit:wght@400;500;600;700&family=Kanit:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
-<link rel="stylesheet" href="style.css?v=5.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achita Thawontash · Portfolio</title>
+<meta name="description" content="Portfolio ของ Achita Thawontash (อชิตะ ถาวรทัศน์) นักศึกษา ปวส. สาขาเทคโนโลยีคอมพิวเตอร์ สนใจ Programming, Web Development และ IoT">
+<meta name="theme-color" content="#0a0f1f">
+<!-- ⚠ เมื่ออัปโหลดเว็บแล้ว ให้เปลี่ยน og:image / twitter:image เป็น URL เต็ม เช่น https://ชื่อผู้ใช้.github.io/ชื่อโปรเจกต์/assets/og-image.png -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Achita Thawontash · Portfolio">
+<meta property="og:title" content="Achita Thawontash · Portfolio">
+<meta property="og:description" content="นักศึกษา ปวส. สาขาเทคโนโลยีคอมพิวเตอร์ สนใจ Programming, Web Development และ IoT">
+<meta property="og:locale" content="th_TH">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/og-image.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Prompt:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-mark">AT</div><i></i></div>
+<a class="skip" href="#main" data-en="Skip to content">ข้ามไปที่เนื้อหา</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2"/><rect x="6" y="14" width="12" height="7"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M8 16v-5m4 5V8m4 8v-3"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-school" viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5-10-5z"/><path d="M6 10.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-5.5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-line" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+</svg>
 
-<!-- ===== เมนูข้าง ===== -->
-<header class="hd">
-  <div class="brand">
-    <div id="logoBox" title="โลโก้บริษัท · คลิกเพื่ออัปโหลดรูปใหม่ · Shift+คลิกเพื่อกลับไปใช้ไฟล์เดิม"><img id="logoImg" class="hide" alt="โลโก้บริษัท"><span id="logoMk">LOGO</span></div><input type="file" id="logoFile" accept="image/*" class="hide">
-    <div id="brandTx"><div class="font-semibold">PMS</div><div class="sub"><span>Pallet Management System</span><span>ระบบจัดรวมเลทและตัดยอด</span><span>เวอร์ชัน <span id="verTx"></span></span></div></div>
-  </div>
-  <div id="tabs">
-    <button class="tab on" data-t="stock">สต็อก</button><button class="tab" data-t="opt">จัดชุด Cap</button><button class="tab" data-t="mrg">รวมเลท</button><button class="tab" data-t="fix">แก้เกิน Cap</button><button class="tab" data-t="cap">Master Cap</button><button class="tab" data-t="log">ประวัติ</button><button class="tab" data-t="sum">สรุปประจำวัน</button>
-  </div>
-</header>
-
-<main>
-  <div class="pg">
-    <div class="pg-t"><h1 id="pgT">สต็อก</h1><p id="pgS"></p></div>
-    <div class="pg-a" id="pgA">
-      <button class="btn p" id="bImp">นำเข้า Excel / CSV</button>
-      <button class="btn" id="bExp">Export ที่กรองแล้ว</button>
-      <span class="sep"></span>
-      <button class="btn" id="bManual" data-manual="1" title="เปิดคู่มือการใช้งานระบบรวมเลท-ตัดเลท (PDF)">📖 คู่มือ</button>
-<button type="button" class="btn" onclick="document.getElementById('howDlg').showModal()">❓ วิธีใช้</button>
-      <a href="https://forms.gle/7TehEGxbBTK1XoYa8" target="_blank" rel="noopener noreferrer" class="btn" id="bReport" title="แจ้งหรือรายงานข้อผิดพลาด">⚠️ แจ้งปัญหา</a>
-      <button class="btn" id="bTheme">ธีม</button>
-      <button class="btn d" id="bClr">ล้างข้อมูล</button>
-      <input type="file" id="fIn" accept=".xlsx,.xls,.csv" class="hide">
-    </div>
-  </div>
-  <div id="kpi"></div>
-
-  <!-- ===== แท็บสต็อก ===== -->
-  <section id="v-stock" class="card overflow-hidden">
-    <div class="p-3 flex flex-wrap gap-2 items-center">
-      <input class="inp" style="max-width:340px" id="q" placeholder="ค้นหารวม Item / LPN / Lot / Location (กด / )">
-      <select class="inp" style="max-width:150px" id="fWh"></select>
-      <button class="btn" id="bReset">ล้างตัวกรอง</button>
-      <span class="sub" id="cnt"></span>
-    </div>
-    <div class="ruleBar"></div>
-    <details class="fp" id="fp"><summary><span>⚙ ตัวกรองคอลัมน์</span><span class="chip wn" id="fpCnt" style="display:none"></span><span class="sub">สินค้า · Location · LPN · สถานะ</span></summary><div class="fg">
-<div class="fgrp"><div class="fgt">สินค้า</div><label class="ff"><span>Item</span><input class="inp" data-f="item" placeholder="เช่น 1234"></label><label class="ff"><span>ชื่อสินค้า</span><input class="inp" data-f="desc" placeholder="กรองชื่อ"></label><label class="ff"><span>Lot</span><input class="inp" data-f="lot" placeholder="กรอง Lot"></label></div>
-<div class="fgrp"><div class="fgt">Location</div><label class="ff"><span>ประเภท</span><select class="inp" data-f="locz"><option value="">ทุก Location</option><option value="nopk">ไม่เอา PICKTO</option><option value="nosg">ไม่เอา STAGE</option><option value="nopksg">ไม่เอา PICKTO + STAGE</option><option value="rack">เฉพาะ Rack ปกติ</option><option value="pk">เฉพาะ PICKTO</option><option value="sg">เฉพาะ STAGE</option></select></label><label class="ff"><span>มีคำว่า</span><input class="inp" data-f="loc" placeholder="กรอง Location"></label><label class="ff"><span>ไม่เอา</span><input class="inp" data-f="locx" placeholder="เช่น 02A, CS3"></label></div>
-<div class="fgrp"><div class="fgt">LPN</div><label class="ff"><span>LOT หลาย Location</span><select class="inp" data-f="spl"><option value="">ทั้งหมด</option><option value="split">มี LOT ค้างหลาย Location (เช่น STAGE)</option><option value="single">Location เดียว</option></select></label><label class="ff"><span>ประเภท</span><select class="inp" data-f="lpnt"><option value="">ทุกประเภท LPN</option><option value="nonum">ไม่เอา LPN ตัวเลขล้วน</option><option value="num">เฉพาะ LPN ตัวเลขล้วน</option></select></label><label class="ff"><span>มีคำว่า</span><input class="inp" data-f="lpn" placeholder="กรอง LPN"></label><label class="ff"><span>ไม่เอาขึ้นต้นด้วย</span><input class="inp" data-f="lpnx" placeholder="เช่น 00001784"></label></div>
-<div class="fgrp"><div class="fgt">สถานะ</div><label class="ff"><span>Allocated</span><select class="inp" data-f="alloc"><option value="">ทุก Allocated</option><option value="free">Allocated = 0 (พร้อมรวม/ตัด)</option><option value="held">มี Allocated &gt; 0</option></select></label><label class="ff"><span>สถานะ Cap</span><select class="inp" data-f="st"><option value="">ทุกสถานะ</option><option value="ok">OK</option><option value="merge">รอรวม</option><option value="over">เกิน Cap</option><option value="alloc">ติด Allocated (ทั้งหมด)</option><option value="partial">จองบางล็อต (ต้องเคลียร์ทั้งพาเลท)</option></select></label><label class="ff"><span>Status / เงื่อนไขรวมเลท</span><select class="inp" data-f="fs"><option value="">ทุก Status</option><option value="ok">ผ่านเงื่อนไข</option><option value="not">ไม่ผ่าน (ไม่นำไปรวม)</option></select></label><label class="ff"><span>Lot Status</span><input class="inp" data-f="ls" placeholder="เช่น HOLD"></label><label class="ff"><span>คลัง (WH)</span><select class="inp" data-f="wh" id="cWh"></select></label></div>
-</div></details>
-    <div class="overflow-x-auto"><table style="min-width:1500px"><thead>
-      <tr id="hSort"></tr>
-    </thead><tbody id="tb"></tbody></table></div>
-    <div class="sbar"><div id="sbInfo"></div><div class="sb-c hpg" id="sbPg" data-qs="#q"></div><div id="sbChips" class="flex gap-2 items-center"></div></div>
-  </section>
-
-  <!-- ===== แท็บจัดชุด ===== -->
-  <section id="v-opt" class="card p-3 hide">
-    <div class="flex flex-wrap gap-2 items-center mb-3">
-      <input class="inp" style="max-width:320px" id="oq" placeholder="ค้นหา Item / ชื่อ / LPN">
-      <select class="inp" style="max-width:260px" id="om"><option value="bal">กระจายสมดุล (พาเลทน้อยสุด)</option><option value="fill">เติมเต็ม Cap ก่อน</option></select>
-      <span class="sub">ชุดละไม่เกิน Master Cap · ไม่แยก LPN ข้ามชุด · ไม่รวมข้ามคลัง (CS ต่างกัน)</span>
-    </div>
-    <div id="oBar" class="flex flex-wrap gap-2 items-end mb-3"></div><div id="oList" class="grid gap-2"></div>
-  </section>
-
-  <!-- ===== แท็บรวมเลท (เลือกเอง / ให้โปรแกรมหาชุดที่ตรง Cap) ===== -->
-  <section id="v-mrg" class="grid gap-3 hide">
-    <details class="card p-3" id="mPrioBox" open>
-      <summary class="cursor-pointer font-semibold">ลำดับ Item ที่ควรทำก่อน <span class="sub" id="mPrioSub"></span></summary>
-      <div class="flex flex-wrap gap-2 items-center mt-2 mb-2"><button class="btn p" id="bNext">ทำ Item ถัดไป ▶</button><input class="inp" style="max-width:260px" id="mpq" type="search" placeholder="ค้นหา Item / ชื่อ / WH ในลำดับ" autocomplete="off">
-        <span class="sub">เรียงตามลำดับที่ตั้งเอง (ถ้ามี) แล้วตามจำนวนพาเลทที่รวมแล้วจะว่างได้มากสุด · Item ที่ OK แล้วจะอยู่ท้ายสุด · ตั้งลำดับเองได้ที่แท็บ Master Cap</span></div>
-      <div id="mPrio" class="overflow-x-auto"></div>
-    </details>
-    <details class="card p-3" id="mTopBox" open>
-      <summary class="cursor-pointer font-semibold">Item ที่มีพาเลทเยอะสุด แยกตาม CS <span class="sub" id="mTopSub"></span></summary>
-      <div class="flex flex-wrap gap-2 items-center mt-2 mb-2"><div class="flex flex-wrap gap-1" id="mTopTabs"></div><span class="sub">นับเฉพาะพาเลทที่ Allocated = 0 และ Status ผ่านเงื่อนไข (รวม/ตัดได้จริง)</span></div>
-      <div id="mTop" class="overflow-x-auto"></div>
-    </details>
-    <div class="card p-3 grid gap-2" id="mWork">
-      <ol class="stp" id="mStp"><li><b>1</b>เลือก Item</li><li><b>2</b>ติ๊ก LPN ที่จะรวม (≥ 2)</li><li><b>3</b>เลือก LPN ที่เก็บ</li><li><b>4</b>กดรวมเลท · ยอดออกจากสต็อกทันที</li></ol>
-      <div class="flex flex-wrap gap-2 items-center">
-        <input class="inp" style="max-width:240px" id="mq" placeholder="ค้นหา Item / ชื่อ">
-        <select class="inp" style="max-width:440px" id="mi"></select>
-        <label class="flex items-center gap-1 sub" style="cursor:pointer" title="รวมเลท/ตัดยอดจน Item นี้ OK แล้ว ให้ไป Item ถัดไปเอง"><input type="checkbox" id="mAN"> ถัดไปอัตโนมัติ</label>
-        
+<div class="progress" aria-hidden="true"><i id="progBar"></i></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i></div>
+<div class="cursor-glow" id="glow" aria-hidden="true"></div>
+<div class="cursor-ring" id="ring" aria-hidden="true"></div>
+<main id="main" tabindex="-1">
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar" id="sidebar" aria-label="ข้อมูลส่วนตัว" data-aria-en="Profile">
+    <div class="sidebar-info">
+      <figure class="avatar-box"><img id="profileImg" src="assets/profile.jpg" alt="รูปโปรไฟล์ Achita Thawontash" width="80" height="80"></figure>
+      <div class="info-content">
+        <h1 class="name" id="nameEl" data-text="Achita Thawontash">Achita Thawontash</h1>
+        <p class="title" data-en="Computer Technology Student">นักศึกษาเทคโนโลยีคอมพิวเตอร์</p>
+        <p class="role" aria-hidden="true"><span class="role-lb">&gt;</span> <span id="typed"></span><i class="caret"></i></p>
       </div>
-      <div class="ruleBar"></div>
-      <div id="mBar" class="flex flex-wrap gap-2 items-end"></div>
-      <div class="flex flex-wrap gap-2 items-center"><span id="mSum"></span><div class="flex-1"></div>
-        <button class="btn" id="bMClr">ล้างที่เลือก</button><button class="btn" id="bMAuto" title="ให้โปรแกรมหาชุดที่ตรง Cap โดยดึงเศษ (พาเลทยอดน้อยหลายใบ) มารวมก่อน">หาชุดที่ตรง Cap · เศษก่อน</button><button class="btn" id="bMAutoB" title="ให้โปรแกรมหาชุดที่ตรง Cap โดยใช้พาเลทยอดใหญ่ก่อน (วิธีเดิม)">หาชุดที่ตรง Cap · พาเลทใหญ่ก่อน</button><button class="btn p" id="bMrg" disabled>รวมเลท…</button><button class="btn p" id="bMCut" disabled title="ใช้ได้เมื่อยอดที่เลือกเท่ากับหรือน้อยกว่า Master Cap">ตัดยอด…</button></div>
-      <div class="sub">ติ๊กเลือก LPN เอง แล้วกด “รวมเลท” หรือกด “ให้โปรแกรมหาชุดที่ตรง Cap” เพื่อให้แบ่งชุดให้ แล้วเลือกรวมเลท/ตัดยอดอัตโนมัติทั้งหมดหรือทีละชุด (ถ้าติ๊กไว้บางส่วน โปรแกรมจะหา LPN มาเติมให้ครบ Cap เป็นชุดแรก) · รวมได้เฉพาะ LPN ในคลัง (CS) เดียวกันเท่านั้น · ระบบยังไม่รวมจนกว่าคุณจะกดยืนยัน · <b>รวมเลท/ตัดยอดได้เฉพาะ LPN ที่ Allocated = 0 , Status = OK และ Lot Status อยู่ในรายการที่อนุญาต</b> (LPN ที่มี Allocated จะถูกล็อกและไม่ถูกนำไปจัดชุดให้) · เมื่อยอดรวมที่เลือก<b>เท่ากับหรือน้อยกว่า Cap</b> (ไม่เกิน) กด “ตัดยอด” เพื่อตัดชุดนี้ออกจากสต็อกได้ ไม่จำเป็นต้องเต็ม Cap (ยกเลิกได้จากประวัติการตัดยอด)</div>
+      <button class="info-more-btn" id="moreBtn" type="button" aria-expanded="false" aria-controls="sidebarMore"><span data-en="Show Contacts">ดูข้อมูลติดต่อ</span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></button>
     </div>
-    <div id="mPrev"></div>
-    <div class="card overflow-hidden"><div class="overflow-x-auto"><table><thead><tr><th></th><th>LPN</th><th>Location</th><th>Lot</th><th class="r">Case On Hand</th><th class="r">Allocated</th><th>Status (ไฟล์)</th><th>LPN ปลายทาง</th></tr></thead><tbody id="mTb"></tbody></table></div></div>
-    <div id="mRes"></div>
-    <div class="flex flex-wrap gap-2 items-center" id="mHistHd"><div class="font-semibold">ประวัติการรวมเลท</div><input class="inp" style="max-width:300px" id="mhq" placeholder="ค้นหา Item / ชื่อ / LPN"><span class="sub" id="mhInfo"></span><div class="flex-1"></div><button class="btn s d hide" id="mhDelF"></button><button class="btn s hide" id="mhExpF"></button><button class="btn s d hide" id="mhUndF"></button><button class="btn s" id="bMHAll">Export ประวัติรวมเลททั้งหมด (Excel)</button><button class="btn s d" id="bMHClr">ล้างประวัติรวมเลท</button></div><div id="mHist" class="grid gap-2"></div>
-    <div class="flex flex-wrap gap-2 items-center" id="cHistHd"><div class="font-semibold">ประวัติการตัดยอด</div><input class="inp" style="max-width:300px" id="chq" placeholder="ค้นหา Item / ชื่อ / LPN"><span class="sub" id="chInfo"></span><div class="flex-1"></div><button class="btn s d hide" id="chDelF"></button><button class="btn s hide" id="chExpF"></button><button class="btn s d hide" id="chUndF"></button><button class="btn s" id="bCHAll">Export ประวัติตัดยอดทั้งหมด (Excel)</button><button class="btn s d" id="bCHClr">ล้างประวัติตัดยอด</button></div><div id="cHist" class="grid gap-2"></div>
-  </section>
-
-  <!-- ===== แท็บแก้เกิน Cap ===== -->
-  <section id="v-fix" class="grid gap-3 hide">
-    <div class="card p-3 grid gap-2">
-      <div class="flex flex-wrap gap-2 items-center">
-        <input class="inp" style="max-width:280px" id="fq" placeholder="ค้นหา Item / ชื่อ / LPN">
-        <label class="flex items-center gap-1"><input type="checkbox" id="fFill" checked> ยุบส่วนเกินไปเติมพาเลทอื่นก่อน</label>
-        <div class="flex-1"></div><button class="btn p" id="bFixAll">แก้ทั้งหมด…</button>
+    <div class="sidebar-info-more" id="sidebarMore">
+      <div class="separator"></div>
+      <ul class="contacts-list">
+        <li class="contact-item"><div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></div><div class="contact-info"><p class="contact-title" data-en="Email">อีเมล</p><a href="mailto:achitat6@gmail.com" class="contact-link">achitat6@gmail.com</a><button class="copy-btn" type="button" data-copy="achitat6@gmail.com" aria-label="คัดลอกอีเมล" data-aria-en="Copy email"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span data-en="Copy">คัดลอก</span></button></div></li>
+        <li class="contact-item"><div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></div><div class="contact-info"><p class="contact-title" data-en="Phone">โทรศัพท์</p><a href="tel:+66971212306" class="contact-link">097-121-2306</a></div></li>
+        <li class="contact-item"><div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-school"/></svg></div><div class="contact-info"><p class="contact-title" data-en="School">สถานศึกษา</p><span class="contact-link" data-en="Lopburi Technical College">วิทยาลัยเทคนิคลพบุรี</span></div></li>
+      </ul>
+      <div class="separator"></div>
+      <ul class="social-list">
+        <li><a class="social-link" href="https://github.com/achita-yuki" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+        <li><a class="social-link" href="https://web.facebook.com/profile.php?id=61592262714954" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="i" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        <li><a class="social-link" href="https://line.me/ti/p/xNK7rD4b2B" target="_blank" rel="noopener noreferrer" aria-label="LINE"><svg class="i" aria-hidden="true"><use href="#i-line"/></svg></a></li>
+      </ul>
+      <p class="clock" id="clock" aria-hidden="true"></p>
+      <div class="swatches" role="group" aria-label="สีธีม" data-aria-en="Accent colour">
+        <button class="sw" type="button" data-acc="mint" style="--sw:#5eead4" aria-pressed="true" aria-label="มิ้นต์" data-aria-en="Mint"></button>
+        <button class="sw" type="button" data-acc="rose" style="--sw:#fb7185" aria-pressed="false" aria-label="โรส" data-aria-en="Rose"></button>
+        <button class="sw" type="button" data-acc="amber" style="--sw:#fbbf24" aria-pressed="false" aria-label="อำพัน" data-aria-en="Amber"></button>
+        <button class="sw" type="button" data-acc="blue" style="--sw:#60a5fa" aria-pressed="false" aria-label="ฟ้า" data-aria-en="Blue"></button>
+        <label class="sw sw-custom" title="เลือกสีเอง"><input type="color" id="customColor" value="#5eead4" aria-label="เลือกสีที่ต้องการเอง" data-aria-en="Pick your own colour"></label>
       </div>
-      <div class="sub">วิธีแก้: เก็บยอดไว้ที่ LPN เดิมเท่ากับ Cap · ส่วนเกินย้ายไปเติมพาเลทอื่นของ Item เดียวกันที่ยังมีที่ว่าง (เติมพาเลทที่เกือบเต็มก่อน) · ที่เหลือเปิด LPN ใหม่ (ชื่อ “LPNเดิม-N1” ไม่เกิน Cap ต่อ LPN) · ดึงจากล็อตใหม่สุดก่อน · พาเลทที่ติด Allocated แก้ไม่ได้ (ต้องเคลียร์ทั้งพาเลทก่อน) · ยกเลิกได้จากประวัติ</div>
+      <div class="side-tools">
+        <button class="tool-btn" id="cmdBtn" type="button" aria-label="ค้นหาและคำสั่งด่วน (Ctrl+K)" data-aria-en="Quick search (Ctrl+K)" title="Ctrl + K"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg></button>
+        <button class="tool-btn" id="langBtn" type="button" aria-label="เปลี่ยนภาษา / Switch language">EN</button>
+        <button class="tool-btn" id="fxBtn" type="button" aria-pressed="true" aria-label="เอฟเฟกต์เคลื่อนไหว: เปิด/ปิด" data-aria-en="Motion effects: on/off"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg></button>
+        <button class="tool-btn" id="themeBtn" type="button" aria-label="สลับโหมดสว่าง / มืด"><svg class="i ic-sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="i ic-moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      </div>
     </div>
-    <div class="card overflow-hidden"><div class="overflow-x-auto" id="fTbWrap"><table><thead><tr><th>Item</th><th>ชื่อสินค้า</th><th>LPN</th><th>Location</th><th class="r">Case On Hand</th><th class="r">Cap</th><th class="r">ส่วนเกิน</th><th>แผนแก้ไข</th><th></th></tr></thead><tbody id="fTb"></tbody></table></div></div>
-    <div class="flex flex-wrap gap-2 items-center"><div class="font-semibold">ประวัติการแก้เกิน Cap</div><input class="inp" style="max-width:300px" id="fhq" placeholder="ค้นหา Item / ชื่อ / LPN / ล็อต"><span class="sub" id="fhInfo"></span><div class="flex-1"></div><button class="btn s d" id="bFHClr">ล้างประวัติแก้เกิน Cap</button></div><div id="fHist" class="grid gap-2"></div>
-  </section>
+  </aside>
 
-  <!-- ===== แท็บ Master Cap ===== -->
-  <section id="v-cap" class="card overflow-hidden hide">
-    <div class="p-3 flex flex-wrap gap-2 items-center">
-      <input class="inp" style="max-width:320px" id="cq" placeholder="ค้นหา Item / ชื่อ">
-      <button class="btn p" id="bCapIn">นำเข้า Master Cap / Master Cap update (เพิ่ม/อัปเดต ต่อเนื่องได้)</button>
-      <button class="btn" id="bCapOut">Export Master Cap</button>
-      <input type="file" id="fCap" accept=".xlsx,.xls,.csv" class="hide">
-      <span class="sub">ลำดับ: Cap ที่แก้เองรายคลัง (เลือก CS ในช่องกำหนด) &gt; Master Cap (ฐานที่นำเข้า / แก้เอง) &gt; Pack &gt; ค่าเริ่มต้นคลัง (CS1 72 · CS2 64 · CS3 72) · ไฟล์นำเข้า: Item, Master Cap (+ ชื่อ, Priority ถ้ามี) หรือไฟล์ Master Cap update (Item + CAP CS1/CS2/CS3 · ใช้ Cap ตามคลังของพาเลท) · นำเข้าไฟล์ใหม่ได้เรื่อย ๆ — Item ใหม่จะเพิ่ม Item เดิมจะอัปเดต ส่วนที่ไม่อยู่ในไฟล์คงเดิม · <b id="capInfo"></b></span>
-    </div>
-    <div class="overflow-x-auto"><table><thead><tr><th>Item</th><th>ชื่อสินค้า</th><th>WH</th><th class="r">Cap ที่ใช้</th><th>ที่มา</th><th>ลำดับทำก่อน</th><th>กำหนด Master Cap</th></tr></thead><tbody id="cb"></tbody></table></div>
-  </section>
+  <div class="main-content">
+    <nav class="navbar" aria-label="เมนูหลัก" data-aria-en="Main menu">
+      <ul class="navbar-list">
+        <li><button class="navbar-link active" data-nav="about" aria-current="page" type="button">About</button></li>
+        <li><button class="navbar-link" data-nav="resume" type="button">Resume</button></li>
+        <li><button class="navbar-link" data-nav="portfolio" type="button">Portfolio</button></li>
+        <li><button class="navbar-link" data-nav="contact" type="button">Contact</button></li>
+      </ul>
+    </nav>
 
-  <!-- ===== แท็บประวัติ ===== -->
-  <section id="v-log" class="card overflow-hidden hide">
-    <div class="p-3 flex flex-wrap gap-2 items-center"><input class="inp" style="max-width:340px" id="lq" placeholder="ค้นหา Item / LPN / Lot / ประเภท / หมายเหตุ"><span class="sub" id="lInfo"></span><div class="flex-1"></div><button class="btn d hide" id="bLogDelF"></button><button class="btn d" id="bLogClr">ล้างประวัติทั้งหมด</button></div>
-    <div class="overflow-x-auto" id="lbWrap"><table><thead><tr><th>เวลา</th><th>ประเภท</th><th>Item</th><th>LPN</th><th>Lot</th><th class="r">จำนวน</th><th>WH</th><th>หมายเหตุ</th><th></th></tr></thead><tbody id="lb"></tbody></table></div>
-  </section>
-  <!-- ===== แท็บสรุปประจำวัน ===== -->
-  <section id="v-sum" class="grid gap-3 hide">
-    <div class="card p-3 flex flex-wrap items-center gap-2 no-print">
-      <button class="btn" id="sPrev" title="วันก่อนหน้า">◀</button><input type="date" class="inp" style="max-width:170px" id="sDate"><button class="btn" id="sNext" title="วันถัดไป">▶</button><button class="btn" id="sToday">วันนี้</button>
-      <select class="inp" id="sWh" style="max-width:130px" title="กรองตามคลัง"></select>
-      <div class="flex-1"></div><button class="btn" id="sXls">Export Excel</button><button class="btn" id="sPrint">พิมพ์</button>
-    </div>
-    <div id="sTit"></div>
-    <div id="sKpi" class="grid gap-3" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))"></div>
-    <div class="card p-3"><div class="font-semibold mb-2">แยกตาม CS</div><div id="sCs" class="overflow-x-auto"></div></div>
-    <div class="card p-3"><div class="font-semibold mb-2">แยกตาม Item</div><div id="sItem" class="overflow-x-auto"></div></div>
-    <div class="card p-3"><div class="font-semibold mb-1">ยังต้องทำต่อ (สถานะสต็อกตอนนี้)</div><div class="sub mb-2">ไม่ขึ้นกับวันที่เลือก · นับเฉพาะพาเลทที่ Allocated = 0</div><div id="sTodo" class="overflow-x-auto"></div></div>
-  </section>
+    <!-- ===== ABOUT ===== -->
+    <article class="about active" data-page="about">
+      <header><h2 class="h2 article-title" data-en="About Me">เกี่ยวกับฉัน</h2></header>
+      <section class="about-text">
+        <p data-en="I'm a second-year Higher Vocational Certificate (Pvs.) student in Computer Technology at Lopburi Technical College. I love learning by building real projects — from programming and websites to connecting electronic devices to IoT systems.">ผมเป็นนักศึกษา ปวส. ปีที่ 2 สาขาเทคโนโลยีคอมพิวเตอร์ ที่วิทยาลัยเทคนิคลพบุรี ชอบเรียนรู้และลงมือทำโปรเจกต์จริง ตั้งแต่การเขียนโปรแกรม การสร้างเว็บไซต์ ไปจนถึงการเชื่อมต่ออุปกรณ์อิเล็กทรอนิกส์กับระบบ IoT</p>
+        <p data-en="My past work includes a cold-storage warehouse stock management system (PMS Project), a water-quality monitoring system for catfish farming, a website about catfish in Thailand, and a Machine Learning project using Decision Trees.">ผลงานที่ผ่านมามีทั้งระบบจัดการสต็อกคลังสินค้าห้องเย็น (PMS Project) ระบบตรวจสอบคุณภาพน้ำสำหรับเลี้ยงปลาดุก เว็บไซต์ข้อมูลปลาดุกในประเทศไทย และโปรเจกต์ Machine Learning ด้วย Decision Tree</p>
+      </section>
+
+      <section class="term" aria-label="สรุปข้อมูลแบบเทอร์มินัล" data-aria-en="Terminal summary">
+        <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>achita@portfolio:~</span></div>
+        <pre class="term-body" id="termBody"></pre>
+      </section>
+
+      <div class="marquee" aria-hidden="true"><div class="marquee-track">
+        <span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>PYTHON</span><span>PANDAS</span><span>MACHINE LEARNING</span><span>ESP32</span><span>ARDUINO</span><span>IOT</span><span>INDEXEDDB</span>
+        <span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>PYTHON</span><span>PANDAS</span><span>MACHINE LEARNING</span><span>ESP32</span><span>ARDUINO</span><span>IOT</span><span>INDEXEDDB</span>
+      </div></div>
+
+      <div class="marquee rev" aria-hidden="true"><div class="marquee-track">
+        <span>PROGRAMMING</span><span>WEB DEVELOPMENT</span><span>IOT</span><span>MACHINE LEARNING</span><span>DATA ANALYSIS</span><span>LEARNING BY BUILDING</span>
+        <span>PROGRAMMING</span><span>WEB DEVELOPMENT</span><span>IOT</span><span>MACHINE LEARNING</span><span>DATA ANALYSIS</span><span>LEARNING BY BUILDING</span>
+      </div></div>
+
+      <section class="stats" aria-label="สถิติ" data-aria-en="Stats">
+        <div class="stat"><b data-count="projects">0</b><span data-en="Projects">ผลงาน</span></div>
+        <div class="stat"><b data-count="tech">0</b><span data-en="Technologies used">เทคโนโลยีที่ใช้</span></div>
+        <div class="stat"><b data-count="areas">3</b><span data-en="Areas of interest">สายที่สนใจ</span></div>
+      </section>
+
+      <section class="service">
+        <h3 class="h3 service-title" data-en="What I do">สิ่งที่ผมทำ</h3>
+        <ul class="service-list">
+          <li class="service-item"><div class="service-icon-box"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></div><div class="service-content-box"><h4 class="h4" data-en="Web Development">Web Development</h4><p class="service-item-text" data-en="Building responsive websites and web apps with HTML, CSS and JavaScript.">สร้างเว็บไซต์และเว็บแอปที่ใช้ได้ทุกหน้าจอด้วย HTML, CSS และ JavaScript</p></div></li>
+          <li class="service-item"><div class="service-icon-box"><svg class="i" aria-hidden="true"><use href="#i-chip"/></svg></div><div class="service-content-box"><h4 class="h4">IoT</h4><p class="service-item-text" data-en="Connecting sensors and boards such as ESP32 and Arduino into working systems.">เชื่อมต่อเซนเซอร์และบอร์ดอย่าง ESP32 และ Arduino เป็นระบบที่ใช้งานได้จริง</p></div></li>
+          <li class="service-item"><div class="service-icon-box"><svg class="i" aria-hidden="true"><use href="#i-chart"/></svg></div><div class="service-content-box"><h4 class="h4" data-en="Python &amp; ML">Python &amp; ML</h4><p class="service-item-text" data-en="Analysing data with Pandas and studying Machine Learning such as Decision Trees.">วิเคราะห์ข้อมูลด้วย Pandas และศึกษา Machine Learning เช่น Decision Tree</p></div></li>
+        </ul>
+      </section>
+    </article>
+
+    <!-- ===== RESUME ===== -->
+    <article class="resume" data-page="resume" hidden>
+      <header class="resume-head"><h2 class="h2 article-title">Resume</h2><div class="head-actions"><a class="print-btn dl" id="resumeBtn" href="assets/resume.pdf" download="Resume_Achita_Thawontash.pdf"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg><span data-en="Download Resume (PDF)">ดาวน์โหลดเรซูเม่ (PDF)</span></a><button class="print-btn" id="printBtn" type="button"><svg class="i" aria-hidden="true"><use href="#i-print"/></svg><span data-en="Save this page as PDF">บันทึกหน้านี้เป็น PDF</span></button></div></header>
+      <section class="timeline">
+        <div class="title-wrapper"><div class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></div><h3 class="h3" data-en="Education">ประวัติการศึกษา</h3></div>
+        <ol class="timeline-list">
+          <li class="timeline-item"><h4 class="h4" data-en="Higher Vocational Certificate (Pvs.) Year 2 · Computer Technology">ประกาศนียบัตรวิชาชีพชั้นสูงปีที่ 2 · เทคโนโลยีคอมพิวเตอร์</h4><span data-en="Current">ปัจจุบัน</span><p class="timeline-text" data-en="Lopburi Technical College">วิทยาลัยเทคนิคลพบุรี</p></li>
+          <li class="timeline-item"><h4 class="h4" data-en="Higher Vocational Certificate (Pvs.) Year 1 · Computer Technology">ประกาศนียบัตรวิชาชีพชั้นสูงปีที่ 1 · เทคโนโลยีคอมพิวเตอร์</h4><span data-en="Completed">ผ่านมาแล้ว</span><p class="timeline-text" data-en="Lopburi Technical College">วิทยาลัยเทคนิคลพบุรี</p></li>
+          <li class="timeline-item"><h4 class="h4" data-en="Upper Secondary School · Math – English program">มัธยมศึกษาตอนปลาย · คณิตศาสตร์ - อังกฤษ</h4><span data-en="Academic year 2568 (2025)">ปีการศึกษา 2568</span><p class="timeline-text" data-en="Phatthananikhom School">โรงเรียนพัฒนานิคม</p></li>
+        </ol>
+      </section>
+      <section class="skill">
+        <h3 class="h3 skills-title" data-en="Skills">ทักษะ</h3>
+        <ul class="skill-groups">
+          <li class="content-card"><h4 class="h4">Programming</h4><ul class="chips"><li>Python</li><li>Pandas</li><li>Matplotlib</li><li>Machine Learning</li><li>C / C++ (Arduino)</li></ul></li>
+          <li class="content-card"><h4 class="h4">Web Development</h4><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive Design</li></ul></li>
+          <li class="content-card"><h4 class="h4">IoT</h4><ul class="chips"><li>ESP32</li><li>Arduino</li><li>DS18B20</li><li>Turbidity Sensor</li><li>OLED</li><li>Magnetic Sensor</li></ul></li>
+        </ul>
+        <h3 class="h3 skills-title" data-en="Skills used in projects">ทักษะที่ใช้ในผลงาน</h3>
+        <ul class="skills-list content-card" id="skillBars"></ul>
+      </section>
+    </article>
+
+    <!-- ===== PORTFOLIO ===== -->
+    <article class="portfolio" data-page="portfolio" hidden>
+      <header><h2 class="h2 article-title" data-en="Portfolio">ผลงาน</h2></header>
+      <section class="projects">
+        <ul class="filter-list" id="filters" aria-label="กรองผลงาน" data-aria-en="Filter projects">
+          <li><button class="active" data-f="all" aria-pressed="true" type="button" data-en="All">ทั้งหมด</button></li>
+          <li><button data-f="web" aria-pressed="false" type="button">Web</button></li>
+          <li><button data-f="iot" aria-pressed="false" type="button">IoT</button></li>
+          <li><button data-f="ml" aria-pressed="false" type="button">Python / ML</button></li>
+        </ul>
+        <ul class="project-list" id="projectGrid"></ul>
+      </section>
+    </article>
+
+    <!-- ===== CONTACT ===== -->
+    <article class="contact" data-page="contact" hidden>
+      <header><h2 class="h2 article-title" data-en="Contact">ติดต่อ</h2></header>
+      <section class="contact-form">
+        <h3 class="h3 form-title" data-en="Send me a message">ส่งข้อความถึงผม</h3>
+        <form class="form" id="contactForm">
+          <div class="input-wrapper">
+            <label class="sr" for="fName" data-en="Name">ชื่อ</label>
+            <input class="form-input" id="fName" type="text" placeholder="ชื่อของคุณ" data-en-ph="Your name" required autocomplete="name">
+            <label class="sr" for="fEmail" data-en="Email">อีเมล</label>
+            <input class="form-input" id="fEmail" type="email" placeholder="you@example.com" required autocomplete="email">
+          </div>
+          <label class="sr" for="fMsg" data-en="Message">ข้อความ</label>
+          <textarea class="form-input" id="fMsg" placeholder="อยากคุยเรื่องอะไร บอกได้เลย" data-en-ph="What would you like to talk about?" required maxlength="500"></textarea>
+          <p class="counter" aria-hidden="true"><span id="msgCount">0</span>/500</p>
+          <p class="note" data-en="Pressing send opens your email app with this message ready.">กดส่งแล้วจะเปิดแอปอีเมลของคุณพร้อมข้อความนี้</p>
+          <button class="form-btn" type="submit" id="sendBtn" disabled><svg class="i" aria-hidden="true"><use href="#i-send"/></svg><span data-en="Send message">ส่งข้อความ</span></button>
+        </form>
+      </section>
+    </article>
+  </div>
 </main>
-<div id="toast"></div>
 
-<div id="dz" aria-hidden="true">
-<div class="z" data-in="fIn"><i>📦</i><b>นำเข้าสต็อก</b><span>ปล่อยไฟล์ Excel / CSV ที่นี่</span></div>
-<div class="z" data-in="fCap"><i>🧮</i><b>นำเข้า Master Cap</b><span>ปล่อยไฟล์ Master Cap / Master Cap update ที่นี่</span></div>
+<!-- Modal รายละเอียดผลงาน -->
+<div class="modal-container" id="modal" hidden>
+  <div class="overlay" data-close></div>
+  <section class="project-modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-close-btn" data-close type="button" aria-label="ปิดหน้าต่าง" data-aria-en="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="gal">
+      <button class="main-img" id="mainBtn" type="button" aria-label="ดูภาพขยาย" data-aria-en="View larger image"><img id="mMain" alt=""></button>
+      <div class="thumbs" id="mThumbs"></div>
+    </div>
+    <div class="m-info">
+      <h3 class="h3" id="mTitle"></h3><ul class="chips" id="mTags"></ul><p id="mSum"></p><ul class="points" id="mList"></ul><div id="mLink"></div>
+      <div class="m-nav"><button id="mPrev" type="button" aria-label="ผลงานก่อนหน้า" data-aria-en="Previous project"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button><span id="mCount" aria-live="polite"></span><button id="mNext" type="button" aria-label="ผลงานถัดไป" data-aria-en="Next project"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+    </div>
+  </section>
 </div>
-<div id="pn"><h4>🎨 ปรับแต่งหน้าตา</h4>
-<div class="r"><span>สีหลัก</span><div class="sw" id="pnSw"></div></div>
-<div class="r"><label><input type="checkbox" id="pnD"> ตารางแบบกะทัดรัด (เห็นแถวได้มากขึ้น)</label></div>
-<div class="r"><span>ฟอนต์</span><div id="pnF"></div></div></div>
-<div id="cp"><div class="b"><input id="cpI" placeholder="พิมพ์คำสั่ง… เช่น master, นำเข้า, ธีม" autocomplete="off"><ul id="cpL"></ul><div class="f">↑↓ เลือก · Enter ตกลง · Esc ปิด · เปิดด้วย Alt + K</div></div></div>
-<div id="nw"><div class="b"><div class="h"><b>📢 มีอะไรใหม่</b><button class="btn" id="nwx">✕</button></div><div class="l" id="nwl"></div>
-<div class="f"><span class="sub">ดูย้อนหลังได้ทุกเมื่อที่ปุ่ม “มีอะไรใหม่” หรือ Alt + K</span><button class="btn p" id="nwok">รับทราบ</button></div></div></div>
-<!-- ประกาศถึงผู้ใช้: ขอบัญชี GitHub (แก้ข้อความได้ที่นี่ / ลบทั้งบล็อกเมื่อเลิกใช้) -->
-<dialog id="howDlg" aria-label="วิธีใช้" style="border:1px solid #ccc;border-radius:16px;padding:20px;width:min(360px,90vw)">
-  <h3 style="margin:0 0 12px">❓ วิธีใช้</h3>
-  <div style="display:grid;gap:8px">
-    <a class="btn" href="howto-cap.jpg" onclick="event.preventDefault();howPic.src=this.href;howPic.alt=this.textContent;howView.showModal()">วิธีแก้ Cap ใน Master Cap</a>
-    <a class="btn" href="howto-cancel.jpg" onclick="event.preventDefault();howPic.src=this.href;howPic.alt=this.textContent;howView.showModal()">วิธียกเลิกการรวมเลท</a>
-    <a class="btn" href="github-guide.pdf" target="_blank" rel="noopener">คู่มือดูแลไฟล์ใน GitHub</a>
+<div class="lightbox" id="lightbox" hidden>
+  <button class="modal-close-btn" id="lbClose" type="button" aria-label="ปิดภาพขยาย" data-aria-en="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+  <img id="lbImg" alt="">
+</div>
+<div class="cmd" id="cmd" hidden>
+  <div class="overlay" data-cmd-close></div>
+  <div class="cmd-box" role="dialog" aria-modal="true" aria-label="ค้นหาและคำสั่งด่วน" data-aria-en="Quick search">
+    <div class="cmd-in"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="cmdInput" type="text" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="cmdList" aria-autocomplete="list" aria-label="ค้นหา" data-aria-en="Search" placeholder="พิมพ์เพื่อค้นหา…" data-en-ph="Type to search…">
+      <kbd>Esc</kbd></div>
+    <ul class="cmd-list" id="cmdList" role="listbox"></ul>
+    <div class="cmd-foot"><span><kbd>↑</kbd><kbd>↓</kbd> <span data-en="Select">เลือก</span></span><span><kbd>Enter</kbd> <span data-en="Open">เปิด</span></span></div>
   </div>
-  <form method="dialog" style="text-align:right;margin-top:12px"><button class="btn">ปิด</button></form>
-</dialog>
-<dialog id="howView" aria-label="ภาพวิธีใช้" onclick="if(event.target===this)this.close()" style="border:0;border-radius:12px;padding:12px;width:min(1200px,95vw);max-height:92vh">
-  <form method="dialog" style="position:sticky;top:0;text-align:right;margin-bottom:8px"><button class="btn">✕ ปิด</button></form>
-  <img id="howPic" alt="" style="display:block;width:100%;height:auto">
-</dialog>
-<dialog id="ghNote" aria-labelledby="ghNoteT">
-  <h3 id="ghNoteT">📢 ประกาศ</h3>
-  <p>กรุณากดตอบรับคำเชิญที่ส่งไปในอีเมล CS ที่ให้มาด้วยครับ</p>
-  <p>คำอธิบายและสิ่งที่ไม่ควรทำอยู่ใน <b>Readme.md</b> แล้วครับ</p>
-  <div class="f">
-    <button type="button" class="btn" id="ghNoteOk">รับทราบ</button>
-  </div>
-</dialog>
-<script src="app.js?v=5.0"></script>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<button class="to-top" id="toTop" type="button" aria-label="กลับขึ้นด้านบน" data-aria-en="Back to top"><svg class="ring" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19"/></svg><svg class="i" aria-hidden="true"><use href="#i-up"/></svg></button>
+<p class="sr" id="liveStatus" role="status" aria-live="polite"></p>
+<script src="script.js"></script>
 </body>
 </html>
